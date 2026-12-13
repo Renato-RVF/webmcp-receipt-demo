@@ -39,4 +39,4 @@ Claude Duet reported that it loaded the fixture page and saw **“Native WebMCP 
 
 When troubleshooting, check the page’s registration message first, inspect the tool list second, and verify the returned value and call count after invocation. That sequence gives you a specific stage to investigate.
 
-The original HTML fixture is required to rerun the procedure. This repository contains the writing sample.# webmcp-receipt-demo
+The original HTML fixture is required to rerun the procedure. This repository contains the writing sample.
